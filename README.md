@@ -30,6 +30,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Card games
 
+- [BS.FYI](https://bs.fyi/) - Hearts, Gin Rummy, Canasta, Big Two, Skat and 40 more traditional card games against the computer or with friends.
 - [CardGames.io](https://cardgames.io/) - Hearts, Spades, Gin Rummy, Euchre and more against the computer.
 - [NitroPlayer card games](https://nitroplayer.com/card-games/) - Hearts, Spades, Gin Rummy, Blackjack and Texas Hold'em, solo or with real players.
 - [PlayOK](https://www.playok.com/) - Large multiplayer card and board game rooms.
