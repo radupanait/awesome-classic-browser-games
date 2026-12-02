@@ -55,6 +55,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Board games
 
 - [247 Checkers](https://www.247checkers.com/) - Checkers against the computer with seasonal boards.
+- [CheckersClub](https://checkersclub.com/) - American, Spanish, Brazilian and International 10x10 checkers with casual guest play, bots and puzzles.
 - [Lichess](https://lichess.org/) - Free, open-source chess with puzzles and online play.
 - [NitroPlayer board games](https://nitroplayer.com/board-games/) - Checkers, Backgammon, Reversi, Connect 4 and chess puzzles, solo or online.
 - [PlayOK](https://www.playok.com/) - Checkers, backgammon, reversi and dozens of other board games with live opponents.
