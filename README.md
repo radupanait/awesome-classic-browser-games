@@ -76,6 +76,7 @@ Sites where you can send someone a link and play the same game together.
 ## Daily puzzles
 
 - [NitroPlayer Daily](https://nitroplayer.com/daily/) - A daily Sudoku, Solitaire, Wordle-style word, Mahjong and Word Search, the same for everyone.
+- [Schizle](https://schizle.org/) - Read three clues per case and identify the impossible witness report.
 - [Sudoku.com daily challenges](https://sudoku.com/challenges/daily-sudoku) - One Sudoku per day with monthly trophies.
 
 ## Rules and strategy
