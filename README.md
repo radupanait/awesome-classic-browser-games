@@ -77,6 +77,7 @@ Sites where you can send someone a link and play the same game together.
 
 - [NitroPlayer Daily](https://nitroplayer.com/daily/) - A daily Sudoku, Solitaire, Wordle-style word, Mahjong and Word Search, the same for everyone.
 - [Sudoku.com daily challenges](https://sudoku.com/challenges/daily-sudoku) - One Sudoku per day with monthly trophies.
+- [TrioNine](https://trionine.day/) - Free daily nine-word connections puzzle with three groups of three, explanations and unlimited practice.
 
 ## Rules and strategy
 
