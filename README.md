@@ -25,6 +25,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [CardGames.io Solitaire](https://cardgames.io/solitaire/) - Clean Klondike with a simple interface.
 - [Green Felt](https://greenfelt.net/) - Long-running site with dozens of solitaire variants and daily scores.
 - [NitroPlayer Solitaire](https://nitroplayer.com/games/solitaire/) - Klondike, Spider, FreeCell and Pyramid with big cards, a daily deal and a phone-friendly layout.
+- [Play Solitaire](https://play-solitaire.xyz/) - Klondike, FreeCell, Spider, Pyramid, TriPeaks and Golf with Microsoft FreeCell game numbers, deals you can share by number and a daily challenge.
 - [Solitaired](https://solitaired.com/) - Hundreds of solitaire variants with guides.
 - [World of Solitaire](https://worldofsolitaire.com/) - Over 100 solitaire games with many options.
 
