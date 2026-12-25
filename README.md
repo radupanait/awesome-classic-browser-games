@@ -76,6 +76,7 @@ Sites where you can send someone a link and play the same game together.
 ## Daily puzzles
 
 - [NitroPlayer Daily](https://nitroplayer.com/daily/) - A daily Sudoku, Solitaire, Wordle-style word, Mahjong and Word Search, the same for everyone.
+- [Otterhop — The Daily Skip](https://otterhopgame.com/) - Free daily 7-round word-skipping trivia game where longer valid answers skip your stone farther across the river, with forgiving fuzzy spelling and unlimited practice.
 - [Sudoku.com daily challenges](https://sudoku.com/challenges/daily-sudoku) - One Sudoku per day with monthly trophies.
 
 ## Rules and strategy
