@@ -77,6 +77,7 @@ Sites where you can send someone a link and play the same game together.
 
 - [NitroPlayer Daily](https://nitroplayer.com/daily/) - A daily Sudoku, Solitaire, Wordle-style word, Mahjong and Word Search, the same for everyone.
 - [Sudoku.com daily challenges](https://sudoku.com/challenges/daily-sudoku) - One Sudoku per day with monthly trophies.
+- [DleCentral](https://dlecentral.com/) - Curated directory of daily -dle browser puzzle games across 11 categories paired with 14 free, no-login original daily browser games.
 
 ## Rules and strategy
 
