@@ -75,6 +75,7 @@ Sites where you can send someone a link and play the same game together.
 
 ## Daily puzzles
 
+- [MapTapGames](https://maptapgames.com/) — Daily 3D starry globe geography and history challenge where you drop 5 pins across landmarks, history, sports, and flags with Haversine great-circle distance scoring plus a 36-board Archive and Unlimited mode.
 - [NitroPlayer Daily](https://nitroplayer.com/daily/) - A daily Sudoku, Solitaire, Wordle-style word, Mahjong and Word Search, the same for everyone.
 - [Sudoku.com daily challenges](https://sudoku.com/challenges/daily-sudoku) - One Sudoku per day with monthly trophies.
 
