@@ -62,6 +62,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Minesweeper
 
 - [Minesweeper Online](https://minesweeper.online/) - Competitive Minesweeper with rankings and no-guess mode.
+- [MinesweeperHQ](https://minesweeperhq.com/no-guess/) - No-guess boards with hints that explain the reasoning behind each move.
 - [NitroPlayer Minesweeper](https://nitroplayer.com/games/minesweeper/) - Classic Minesweeper with a daily board.
 
 ## Play with a friend online
