@@ -57,6 +57,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [247 Checkers](https://www.247checkers.com/) - Checkers against the computer with seasonal boards.
 - [Lichess](https://lichess.org/) - Free, open-source chess with puzzles and online play.
 - [NitroPlayer board games](https://nitroplayer.com/board-games/) - Checkers, Backgammon, Reversi, Connect 4 and chess puzzles, solo or online.
+- [Paper Generals](https://papergenerals.com/) - Free, ad-free hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi with AI, puzzles, and interactive lessons.
 - [PlayOK](https://www.playok.com/) - Checkers, backgammon, reversi and dozens of other board games with live opponents.
 
 ## Minesweeper
